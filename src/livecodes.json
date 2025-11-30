@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<div id=\"livecodes-w8y37mma14\"></div>\r\n<script src=\"https://cdn.jsdelivr.net/npm/livecodes@0.12.0/livecodes.umd.js\"></script>\r\n<script>\r\n  const options = {\r\n    \"appUrl\": \"https://v47.livecodes.io/\",\r\n    \"import\": \"id/ffvj479achn\"\r\n  };\r\n  livecodes.createPlayground(\"#livecodes-w8y37mma14\", options);\r\n</script>"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "47"
+}
